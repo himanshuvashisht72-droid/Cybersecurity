@@ -1,0 +1,145 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Security - Keylogger Threat Simulator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="background"></div>
+
+    <div class="container">
+
+        <h1 class="title">
+            CYBER SECURITY
+        </h1>
+
+        <h2 class="subtitle">
+            KEYLOGGER THREAT SIMULATOR
+        </h2>
+
+        <div class="top-panel">
+
+            <div class="card">
+                <h3>Date</h3>
+                <p id="date">Loading...</p>
+            </div>
+
+            <div class="card">
+                <h3>Time</h3>
+                <p id="time">Loading...</p>
+            </div>
+
+        </div>
+
+        <div class="dashboard">
+
+            <div class="card danger">
+
+                <h2>Threat Counter</h2>
+
+                <div class="number" id="threatCounter">
+                    0
+                </div>
+
+            </div>
+
+            <div class="card success">
+
+                <h2>Keyboard Activity</h2>
+
+                <div class="number" id="keyCounter">
+                    0
+                </div>
+
+            </div>
+
+            <div class="card warning">
+
+                <h2>Spacebar Presses</h2>
+
+                <div class="number" id="spaceCounter">
+                    0
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="typing-section">
+
+            <h2>Keyboard Activity Test</h2>
+
+            <textarea
+                id="typingArea"
+                placeholder="Type here to simulate keyboard activity...
+
+This project does NOT record or store your keystrokes.
+It only counts keyboard events for educational purposes."
+            ></textarea>
+
+        </div>
+
+        <div class="status-panel">
+
+            <h2>Threat Status</h2>
+
+            <p id="status">
+                Monitoring Keyboard Activity...
+            </p>
+
+        </div>
+
+        <div class="progress-box">
+
+            <h2>Threat Level</h2>
+
+            <div class="progress">
+
+                <div id="progressBar">
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="terminal">
+
+            <div class="terminal-header">
+                Cyber Security Console
+            </div>
+
+            <div id="terminalLog">
+
+                > Threat simulator initialized...<br>
+                > Keyboard monitoring ready...<br>
+                > Waiting for activity...
+
+            </div>
+
+        </div>
+
+        <footer>
+
+            <p>
+                Educational Cybersecurity Project
+            </p>
+
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+```
